@@ -20,7 +20,7 @@ greeting.innerHTML = "Good Afternoon! Welcome to Xevien Perfumes.";
 
 else{
 
-greeting.innerHTML = "Good Evening! Welcome to Xevien Perfumes.";
+greeting.innerHTML = "Welcome to Xevien Perfumes";
 
 }
 
